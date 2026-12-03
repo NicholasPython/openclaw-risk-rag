@@ -1,0 +1,19 @@
+{
+  "mcp": {
+    "servers": {
+      "risk-rag": {
+        "command": "C:\\RiskRAG\\mcp_server\\.venv\\Scripts\\python.exe",
+        "args": [
+          "C:\\RiskRAG\\mcp_server\\server.py"
+        ],
+        "env": {
+          "PYTHONUTF8": "1",
+          "RISK_RAG_KB_DIR": "C:\\RiskRAG\\knowledge_base",
+          "RISK_RAG_DB_DIR": "C:\\RiskRAG\\db_storage",
+          "OLLAMA_HOST": "http://127.0.0.1:11434",
+          "OLLAMA_EMBED_MODEL": "bge-m3"
+        }
+      }
+    }
+  }
+}

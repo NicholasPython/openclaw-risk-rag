@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# LanceDB & Local Runtime Storage
+db_storage/
+backups/
+*.lance/
+
+# Project Input/Output & Sensitive Evidence
+projects/target_system_docs/*
+!projects/target_system_docs/.gitkeep
+projects/output_reports/*
+!projects/output_reports/.gitkeep
+knowledge_base/EV-*.md
+knowledge_base_telecom/EV-*.md
+
+# Local Secrets, Runbooks & OS Files
+.env
+*.env
+*.bak
+openclaw.json
+openclaw-tailscale-runbook.md
+.DS_Store
+Thumbs.db
